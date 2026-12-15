@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "packageName": "cn.qingminke.app",
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "apkUrl": "https://github.com/QQzhuqiu/qingminke-downloads/releases/download/v0.1.2/qingminke-0.1.2-debug.apk",
+  "sha256": "510702d8e99862ce82c2cfd337d8f9f43a71f7d838924207f6e2f00e4cd2de0b",
+  "sizeBytes": 10911760,
+  "notes": "补充学校网页登录弹窗支持，增加“更多 → 清除登录状态并重试”。重试会保留本地课表和设置，暂停同步，重新登录并核对连接后恢复检查。\n\n针对浏览器可登录而 App 提示账号密码错误的反馈，尚未复现根因，需要在受影响设备重新测试。\n\n该版本仍需手动安装。后续带应用内更新功能的版本将支持检查新版和下载安装。"
+}
