@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "cn.qingminke.app",
-  "versionCode": 3,
-  "versionName": "0.1.2",
-  "apkUrl": "https://github.com/QQzhuqiu/qingminke-downloads/releases/download/v0.1.2/qingminke-0.1.2-debug.apk",
-  "sha256": "510702d8e99862ce82c2cfd337d8f9f43a71f7d838924207f6e2f00e4cd2de0b",
-  "sizeBytes": 10911760,
-  "notes": "补充学校网页登录弹窗支持，增加“更多 → 清除登录状态并重试”。重试会保留本地课表和设置，暂停同步，重新登录并核对连接后恢复检查。\n\n针对浏览器可登录而 App 提示账号密码错误的反馈，尚未复现根因，需要在受影响设备重新测试。\n\n该版本仍需手动安装。后续带应用内更新功能的版本将支持检查新版和下载安装。"
+  "versionCode": 4,
+  "versionName": "0.1.3",
+  "apkUrl": "https://github.com/QQzhuqiu/qingminke-downloads/releases/download/v0.1.3/qingminke-0.1.3-debug.apk",
+  "sha256": "7376f626e14bdc0584a41e51d6434d6e2ae1aedf87336944b33dbe5f3bd7227d",
+  "sizeBytes": 10794866,
+  "notes": "新增应用内更新。打开 App 时检查新版本，可查看更新说明、下载进度、取消下载并重试，下载完成后按安卓系统提示安装。设置增加“应用版本”和“检查新版本”，原课表同步入口明确为“检查课表”。\n\n更新包会检查大小、SHA-256、包名、版本和安装签名。安装包通过独立公开仓库提供，源码继续私密，更新下载不需要学校账号或 GitHub 登录。\n\n已安装0.1.2或更早版本的用户需要手动安装本次0.1.3，后续才会收到应用内更新提示。沿用原测试版签名，可直接覆盖安装并保留课表与设置。首次更新需要允许轻闽科安装应用，并在系统安装界面确认。GitHub连接失败时可稍后重试。\n\n舍友登录失败的根因仍待受影响设备验证。本次更新没有确认解决该登录问题，课表后台刷新和真实调课的已有测试限制继续保留。"
 }
